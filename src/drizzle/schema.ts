@@ -171,6 +171,9 @@ export type TRiskScoreInsert = typeof riskScoreTable.$inferInsert;
 export type TPartnerSelect = typeof supportpartnersTable.$inferSelect;
 export type TPartnerInsert = typeof supportpartnersTable.$inferInsert;
 
+export type TSupportPartnerActionsSelect = typeof supportPartnersActionsTable.$inferSelect;
+export type TSupportPartnerActionsInsert = typeof supportPartnersActionsTable.$inferInsert;
+
 export type TChatRoomSelect = typeof chatRoomTable.$inferSelect;
 export type TChatRoomInsert = typeof chatRoomTable.$inferInsert;
 
